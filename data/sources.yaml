@@ -1,0 +1,18 @@
+# Fuentes de ofertas de empleo.
+# El script lee este archivo y ejecuta los adaptadores activados.
+#
+# Campos por fuente:
+#   name:    adaptador registrado (por ahora solo 'remotive')
+#   enabled: true/false; si falta, cuenta como activada
+#   url:     opcional; por defecto el endpoint oficial del adaptador
+#
+# Una fuente nueva con 'name' desconocido se ignora con un aviso.
+# Recuerda: solo APIs/feeds oficiales que permitan su uso.
+
+sources:
+  - name: remotive
+    enabled: true
+  - name: feinaactiva
+    enabled: true
+    url: "https://feinaactiva.gencat.cat/api/offers/rss?publicationRange=1&zone=cat&keywords=administrador%20de%20sistemas&page=1&limit=3&sort=date&order=desc"
+

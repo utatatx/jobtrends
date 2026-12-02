@@ -1,0 +1,150 @@
+# Diccionario de skills: Administración de sistemas y redes.
+# Formato: skill_canonica: [patrón, sinónimo, ...]
+# La coincidencia es case-insensitive y con límites de palabra.
+linux:
+  - linux
+  - rhel
+  - red hat
+  - debian
+  - ubuntu
+  - centos
+windows server:
+  - windows server
+bash:
+  - bash
+  - shell scripting
+powershell:
+  - powershell
+python:
+  - python
+go:
+  # 'go' a secas matchea el verbo inglés ("go the extra mile"):
+  # solo patrones inequívocas.
+  - golang
+  - go programming
+ansible:
+  - ansible
+terraform:
+  - terraform
+docker:
+  - docker
+kubernetes:
+  - kubernetes
+  - k8s
+vmware:
+  - vmware
+  - vsphere
+  - esxi
+active directory:
+  - active directory
+dns:
+  - dns
+dhcp:
+  - dhcp
+vpn:
+  - vpn
+firewall:
+  - firewall
+  - firewalls
+nginx:
+  - nginx
+apache:
+  - apache
+mysql:
+  - mysql
+postgresql:
+  - postgresql
+  - postgres
+mongodb:
+  - mongodb
+  - mongo
+redis:
+  - redis
+elasticsearch:
+  - elasticsearch
+git:
+  - git
+ci/cd:
+  - ci/cd
+  - cicd
+  - continuous integration
+  - continuous delivery
+jenkins:
+  - jenkins
+gitlab:
+  - gitlab
+aws:
+  - aws
+  - amazon web services
+azure:
+  - azure
+gcp:
+  - gcp
+  - google cloud platform
+  - google cloud
+openstack:
+  - openstack
+prometheus:
+  - prometheus
+grafana:
+  - grafana
+nagios:
+  - nagios
+zabbix:
+  - zabbix
+splunk:
+  - splunk
+siem:
+  - siem
+tcp/ip:
+  - tcp/ip
+  - tcpip
+bgp:
+  - bgp
+ospf:
+  - ospf
+vlan:
+  - vlan
+cisco:
+  - cisco
+juniper:
+  - juniper
+wireshark:
+  - wireshark
+nmap:
+  - nmap
+ldap:
+  - ldap
+kerberos:
+  - kerberos
+samba:
+  - samba
+nfs:
+  - nfs
+virtualization:
+  - virtualization
+  - virtualisation
+  - virtualización
+proxmox:
+  - proxmox
+hyper-v:
+  - hyper-v
+  - hyperv
+haproxy:
+  - haproxy
+iptables:
+  - iptables
+selinux:
+  - selinux
+ssh:
+  - ssh
+raid:
+  - raid
+load balancing:
+  - load balancing
+  - load balancer
+high availability:
+  - high availability
+  - ha cluster
+sql:
+  - sql
